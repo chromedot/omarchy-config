@@ -110,7 +110,7 @@ Then confirm it round-trips against stock defaults:
 SB=$(mktemp -d); cp -r /usr/share/omarchy/config/hypr "$SB/"
 mkdir -p "$SB/omarchy" && cp /usr/share/omarchy/config/omarchy/shell.json "$SB/omarchy/"
 XDG_CONFIG_HOME="$SB" ./install.sh apply
-diff -r "$SB/hypr" ~/.config/hypr     # should match your live config
+diff -r -x '*.bak.*' "$SB/hypr" ~/.config/hypr   # should report no differences
 ```
 
 ## Related repos
