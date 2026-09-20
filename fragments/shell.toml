@@ -1,0 +1,4 @@
+# Machine-level shell overrides (survive theme switches).
+# Bigger bar, icons, menus, and notifications. Default is 12.
+[font]
+base-size = 15

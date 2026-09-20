@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+# Show the Omarchy OSD whenever the power profile changes (Fn+Q, plug/unplug, or a command).
+# Waits on the kernel's platform_profile notification directly: power-profiles-daemon
+# takes ~2s to report Fn+Q changes. Started from ~/.config/hypr/autostart.lua.
+
+import select
+import subprocess
+import time
+
+PROFILE = "/sys/firmware/acpi/platform_profile"
+OSD = {
+    "low-power": ("󰾆", "Power saver"),
+    "balanced": ("󰾅", "Balanced"),
+    "performance": ("󰓅", "Performance"),
+}
+
+
+def watch():
+    with open(PROFILE) as f:
+        last = f.read().strip()
+        poller = select.poll()
+        poller.register(f, select.POLLPRI | select.POLLERR)
+        while True:
+            poller.poll()
+            f.seek(0)
+            profile = f.read().strip()
+            if profile == last or profile not in OSD:
+                continue
+            last = profile
+            icon, message = OSD[profile]
+            subprocess.run(["omarchy-osd", "-i", icon, "-m", message])
+
+
+while True:
+    try:
+        watch()
+    except OSError:
+        time.sleep(2)
