@@ -24,6 +24,7 @@ symptom doesn't repeat it.
 | [`power-profile-osd`](docs/power-profile-osd.md) | `hypr/autostart.lua` + `bin/` | On-screen display when Fn+Q changes the power profile, driven off sysfs so it's instant |
 | [`dictation-ptt`](docs/dictation-ptt.md) | `hypr/bindings.lua` | Hold Right Ctrl to dictate, instead of the F9 toggle |
 | [`roku-remote`](docs/roku-remote.md) | `hypr/bindings.lua` | Numpad Roku remote, live only while the Roku widget's popup is open |
+| [`drag-to-workspace`](docs/drag-to-workspace.md) | `hypr/bindings.lua` + `omarchy/shell.json` | Drag a window onto a workspace pill in the bar and drop it there |
 | [`active-window`](docs/active-window.md) | `hypr/looknfeel.lua` | Thicker gradient border + dimmed inactive windows |
 | [`bar-widgets`](docs/bar-widgets.md) | `omarchy/shell.json` | Registers my custom bar widgets and the hot corner |
 | [`bar-font`](docs/bar-font.md) | `omarchy/shell.toml` | Bar font 12 → 15 |
@@ -121,9 +122,11 @@ useful to anyone, not just on this machine:
 - **omarchy-roku** — bar remote for Rokus on your network (local ECP API)
 - **omarchy-thermostat** — bar control for Radio Thermostat Wi-Fi thermostats
 - **omarchy-hotcorner** — Mac-style hot corner that opens the Omarchy menu
+- **omarchy-drag-to-workspace** — workspace switcher you can drop a dragged window onto
 
-`bar-widgets` and `roku-remote` in this repo are the glue that wires those
-plugins into the shell; the plugins themselves are not vendored here.
+`bar-widgets`, `roku-remote`, `drag-to-workspace` and `workspace-widget` in
+this repo are the glue that wires those plugins into the shell; the plugins
+themselves are not vendored here.
 
 ## License
 
