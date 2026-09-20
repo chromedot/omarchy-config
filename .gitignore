@@ -1,0 +1,12 @@
+# Backups made by install.sh
+*.bak
+*.bak.*
+
+# Editor / OS cruft
+*.swp
+*~
+.DS_Store
+
+# Python bytecode (bin/power-profile-osd is a script, but just in case)
+__pycache__/
+*.pyc
