@@ -4,7 +4,7 @@
 
 ## Goal
 
-Run the 49" LG UltraGear (5120x1440, ~119 PPI) at scale 1.0 for the extra room,
+Run the 45" LG UltraGear 45GR75DC (5120x1440, ~118 PPI) at scale 1.0 for the extra room,
 while the laptop's 3200x2000 panel (`eDP-2`) stays at 1.25 whenever it is on —
 after opening the lid, or with the LG unplugged.
 
