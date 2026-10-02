@@ -31,6 +31,7 @@ MANIFEST=(
   "bar-widgets|omarchy/shell.json|amorey.hotcorner|shell.json.jq|jq"
   "workspace-widget|omarchy/shell.json|amorey.workspaces|shell.json.drag-to-workspace.jq|jq"
   "subpixel-fonts|fontconfig/conf.d/10-subpixel-rgb.conf|<const>rgb</const>|fontconfig.subpixel-rgb.conf|copy"
+  "taskbar-widget|omarchy/shell.json|amorey.taskbar|shell.json.taskbar.jq|jq"
   "bar-font|omarchy/shell.toml|base-size|shell.toml|copy"
 )
 

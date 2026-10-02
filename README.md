@@ -26,6 +26,7 @@ symptom doesn't repeat it.
 | [`dictation-ptt`](docs/dictation-ptt.md) | `hypr/bindings.lua` | Hold Right Ctrl or Right Option to dictate, instead of the F9 toggle |
 | [`roku-remote`](docs/roku-remote.md) | `hypr/bindings.lua` | Numpad Roku remote, live only while the Roku widget's popup is open |
 | [`drag-to-workspace`](docs/drag-to-workspace.md) | `hypr/bindings.lua` + `omarchy/shell.json` | Drag a window onto a workspace pill in the bar and drop it there |
+| [`taskbar-widget`](docs/taskbar-widget.md) | `omarchy/shell.json` | Places the taskbar (running apps + pinned launchers) after the workspace switcher |
 | [`active-window`](docs/active-window.md) | `hypr/looknfeel.lua` | Thicker gradient border + dimmed inactive windows |
 | [`bar-widgets`](docs/bar-widgets.md) | `omarchy/shell.json` | Registers my custom bar widgets and the hot corner |
 | [`subpixel-fonts`](docs/subpixel-fonts.md) | `fontconfig/conf.d/` | RGB subpixel font smoothing — sharper text on the ~118 PPI external LCD |
@@ -125,9 +126,10 @@ useful to anyone, not just on this machine:
 - **omarchy-thermostat** — bar control for Radio Thermostat Wi-Fi thermostats
 - **omarchy-hotcorner** — Mac-style hot corner that opens the Omarchy menu
 - **omarchy-drag-to-workspace** — workspace switcher you can drop a dragged window onto
+- **omarchy-taskbar** — taskbar in the bar: an icon per running app, plus pinned launchers
 
-`bar-widgets`, `roku-remote`, `drag-to-workspace` and `workspace-widget` in
-this repo are the glue that wires those plugins into the shell; the plugins
+`bar-widgets`, `roku-remote`, `drag-to-workspace`, `workspace-widget` and
+`taskbar-widget` in this repo are the glue that wires those plugins into the shell; the plugins
 themselves are not vendored here.
 
 ## License
