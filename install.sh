@@ -22,7 +22,7 @@ FRAG="$REPO/fragments"
 MANIFEST=(
   "power-profile-osd|hypr/autostart.lua|power-profile-osd|autostart.power-profile-osd.lua|lua"
   "speaker-firmware|hypr/autostart.lua|Speaker Force Firmware Load|autostart.speaker-firmware.lua|lua"
-  "dictation-ptt|hypr/bindings.lua|voxtype record start|bindings.dictation-ptt.lua|lua"
+  "dictation-ptt|hypr/bindings.lua|o.bind(\"Alt_R\"|bindings.dictation-ptt.lua|lua"
   "roku-remote|hypr/bindings.lua|define_submap(\"roku\"|bindings.roku-remote.lua|lua"
   "drag-to-workspace|hypr/bindings.lua|drop_to_workspace|bindings.drag-to-workspace.lua|lua"
   "laptop-scale|hypr/monitors.lua|output = \"eDP-2\"|monitors.laptop-scale.lua|lua"

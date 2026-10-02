@@ -1,4 +1,4 @@
-# Push-to-talk dictation on Right Ctrl
+# Push-to-talk dictation on Right Ctrl / Right Option
 
 **File:** `~/.config/hypr/bindings.lua` · **Tweak:** `dictation-ptt`
 
@@ -9,6 +9,12 @@ reach on this keyboard, and a toggle means the mic can be left recording by
 accident. Right Ctrl is unused, sits under the hand, and lends itself to
 hold-to-talk — the mic is open exactly as long as the key is held.
 
+**Right Option (`Alt_R`) does the same.** At the desk the laptop runs in
+clamshell with a Logitech **MX Keys M Mac**, whose bottom-right row is ⌘ ⌥ —
+there is no Right Ctrl, so push-to-talk had no reachable key. Right Option is
+the Mac-layout key in the same spot and is rarely used on Linux. (Right ⌘ was
+not used: it's Super, which drives every Omarchy shortcut.)
+
 ## The change
 
 ```lua
@@ -17,6 +23,7 @@ o.bind("Control_R", "Start dictation (push-to-talk)", "voxtype record start",
   { non_consuming = true, ignore_mods = true })
 o.bind("Control_R", "Stop dictation (push-to-talk)", "voxtype record stop",
   { release = true, non_consuming = true, ignore_mods = true })
+-- same pair again for "Alt_R"
 ```
 
 ## Why the two flags matter
@@ -34,13 +41,13 @@ binding and leave two ways to start a recording that disagree about state.
 ## Verify
 
 ```bash
-hyprctl binds | grep -A3 Control_R
+hyprctl binds | grep -A3 -E 'Control_R|Alt_R'
 ```
 
-Hold Right Ctrl and speak — text should appear on release. Then confirm Ctrl+C
+Hold Right Ctrl (or Right Option) and speak — text should appear on release. Then confirm Ctrl+C
 still copies normally in a terminal and a browser.
 
 ## Revert
 
-Delete the three lines (including the `hl.unbind`) and `hyprctl reload` — F9
+Delete the five lines (including the `hl.unbind`) and `hyprctl reload` — F9
 returns to being the stock dictation toggle.

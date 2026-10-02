@@ -23,7 +23,7 @@ symptom doesn't repeat it.
 | [`intel-vaapi`](docs/intel-vaapi.md) | `hypr/hyprland.lua` | Decode video on the Intel GPU — fixes YouTube flicker/stutter and stops the NVIDIA GPU idling awake |
 | [`speaker-firmware`](docs/speaker-firmware.md) | `hypr/autostart.lua` | Force the TAS2781 amps to load their DSP tuning — fixes thin, bass-less speakers |
 | [`power-profile-osd`](docs/power-profile-osd.md) | `hypr/autostart.lua` + `bin/` | On-screen display when Fn+Q changes the power profile, driven off sysfs so it's instant |
-| [`dictation-ptt`](docs/dictation-ptt.md) | `hypr/bindings.lua` | Hold Right Ctrl to dictate, instead of the F9 toggle |
+| [`dictation-ptt`](docs/dictation-ptt.md) | `hypr/bindings.lua` | Hold Right Ctrl or Right Option to dictate, instead of the F9 toggle |
 | [`roku-remote`](docs/roku-remote.md) | `hypr/bindings.lua` | Numpad Roku remote, live only while the Roku widget's popup is open |
 | [`drag-to-workspace`](docs/drag-to-workspace.md) | `hypr/bindings.lua` + `omarchy/shell.json` | Drag a window onto a workspace pill in the bar and drop it there |
 | [`active-window`](docs/active-window.md) | `hypr/looknfeel.lua` | Thicker gradient border + dimmed inactive windows |
