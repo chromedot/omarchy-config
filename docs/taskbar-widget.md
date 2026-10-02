@@ -32,8 +32,11 @@ The widget itself, along with why it's built the way it is, lives in the
   together. The jq finds the switcher whether it is `amorey.workspaces` (the
   `workspace-widget` tweak) or the stock `omarchy.workspaces`, so the order the
   tweaks are applied in doesn't matter.
+- **Pairs with `workspace-widget`.** Dragging an icon onto a workspace number
+  uses the `amorey.workspaces` switcher's own hit-testing and drop highlight, so
+  that tweak needs to be applied too. Without it, the drag does nothing.
 - **Pins are not part of this tweak.** They're per-user state that the widget
-  writes with `omarchy bar set` when you right-click, the same way the display
+  writes with `omarchy bar set` when you pin from the right-click menu, the same way the display
   panel owns the scale in `monitors.lua`.
 
 ## Verify
@@ -42,7 +45,8 @@ The widget itself, along with why it's built the way it is, lives in the
 jq -c '.bar.layout.left' ~/.config/omarchy/shell.json   # ... amorey.taskbar
 ```
 
-Running apps appear as icons left of center. Right-click one to pin it.
+Running apps appear as icons left of center. Right-click one and choose **Pin to
+taskbar**. Drag an icon onto a workspace number to send its window there.
 
 ## Revert
 
