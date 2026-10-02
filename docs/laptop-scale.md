@@ -4,9 +4,14 @@
 
 ## Goal
 
-Run the 45" LG UltraGear 45GR75DC (5120x1440, ~118 PPI) at scale 1.0 for the extra room,
-while the laptop's 3200x2000 panel (`eDP-2`) stays at 1.25 whenever it is on —
-after opening the lid, or with the LG unplugged.
+Let the external monitor's scale be changed freely from the display panel while
+the laptop's 3200x2000 panel (`eDP-2`) always comes back at 1.25 — after opening
+the lid, or with the LG unplugged.
+
+The 45" LG UltraGear 45GR75DC (5120x1440, ~118 PPI) was tried at 1.0 for the
+extra room; up close, individual pixels were visible inside letters, so it went
+back to 1.25. Both outputs are at 1.25 today, so this rule is currently a guard
+rather than a difference — it matters again the moment the LG's scale changes.
 
 ## Cause
 
