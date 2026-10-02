@@ -25,6 +25,7 @@ MANIFEST=(
   "dictation-ptt|hypr/bindings.lua|voxtype record start|bindings.dictation-ptt.lua|lua"
   "roku-remote|hypr/bindings.lua|define_submap(\"roku\"|bindings.roku-remote.lua|lua"
   "drag-to-workspace|hypr/bindings.lua|drop_to_workspace|bindings.drag-to-workspace.lua|lua"
+  "laptop-scale|hypr/monitors.lua|output = \"eDP-2\"|monitors.laptop-scale.lua|lua"
   "intel-vaapi|hypr/hyprland.lua|LIBVA_DRIVER_NAME|hyprland.intel-vaapi.lua|lua"
   "active-window|hypr/looknfeel.lua|dim_inactive|looknfeel.active-window.lua|lua"
   "bar-widgets|omarchy/shell.json|amorey.hotcorner|shell.json.jq|jq"

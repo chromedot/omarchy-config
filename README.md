@@ -19,6 +19,7 @@ symptom doesn't repeat it.
 
 | Tweak | File | What it does |
 |-------|------|--------------|
+| [`laptop-scale`](docs/laptop-scale.md) | `hypr/monitors.lua` | Pin the laptop panel at 1.25 so the external monitor can run at 1.0 |
 | [`intel-vaapi`](docs/intel-vaapi.md) | `hypr/hyprland.lua` | Decode video on the Intel GPU — fixes YouTube flicker/stutter and stops the NVIDIA GPU idling awake |
 | [`speaker-firmware`](docs/speaker-firmware.md) | `hypr/autostart.lua` | Force the TAS2781 amps to load their DSP tuning — fixes thin, bass-less speakers |
 | [`power-profile-osd`](docs/power-profile-osd.md) | `hypr/autostart.lua` + `bin/` | On-screen display when Fn+Q changes the power profile, driven off sysfs so it's instant |
