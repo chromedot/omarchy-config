@@ -5,11 +5,11 @@
 ## The change
 
 ```ini
-font=JetBrainsMono Nerd Font:size=14
+font=JetBrainsMono Nerd Font:size=11
 ```
 
 Omarchy's default for foot is `size=9`. That was too small to read comfortably
-on this display, so it went to 11 and then to 14.
+on this display, so it went to 11 and (the font was briefly 14 before the panel scale was raised instead; the two compound).
 
 ## Why this way
 
@@ -25,7 +25,7 @@ the terminal used day to day; if you switch, set their size to match
 ## Verify
 
 ```bash
-grep '^font=' ~/.config/foot/foot.ini   # size=14
+grep '^font=' ~/.config/foot/foot.ini   # size=11
 ./install.sh check                      # terminal-font [applied]
 ```
 

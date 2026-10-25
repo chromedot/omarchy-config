@@ -33,7 +33,7 @@ MANIFEST=(
   "subpixel-fonts|fontconfig/conf.d/10-subpixel-rgb.conf|<const>rgb</const>|fontconfig.subpixel-rgb.conf|copy"
   "taskbar-widget|omarchy/shell.json|amorey.taskbar|shell.json.taskbar.jq|jq"
   "bar-font|omarchy/shell.toml|base-size|shell.toml|copy"
-  "terminal-font|foot/foot.ini|size=14|foot.ini|copy"
+  "terminal-font|foot/foot.ini|size=11|foot.ini|copy"
 )
 
 green() { printf '\033[32m%s\033[0m' "$1"; }

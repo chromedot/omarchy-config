@@ -19,7 +19,7 @@ symptom doesn't repeat it.
 
 | Tweak | File | What it does |
 |-------|------|--------------|
-| [`laptop-scale`](docs/laptop-scale.md) | `hypr/monitors.lua` | Pin the laptop panel at 1.25 so changing the external monitor's scale never shrinks it |
+| [`laptop-scale`](docs/laptop-scale.md) | `hypr/monitors.lua` | Pin the laptop panel at 1.6 so changing the external monitor's scale never shrinks it |
 | [`intel-vaapi`](docs/intel-vaapi.md) | `hypr/hyprland.lua` | Decode video on the Intel GPU — fixes YouTube flicker/stutter and stops the NVIDIA GPU idling awake |
 | [`speaker-firmware`](docs/speaker-firmware.md) | `hypr/autostart.lua` | Force the TAS2781 amps to load their DSP tuning — fixes thin, bass-less speakers |
 | [`power-profile-osd`](docs/power-profile-osd.md) | `hypr/autostart.lua` + `bin/` | On-screen display when Fn+Q changes the power profile, driven off sysfs so it's instant |
@@ -31,7 +31,7 @@ symptom doesn't repeat it.
 | [`bar-widgets`](docs/bar-widgets.md) | `omarchy/shell.json` | Registers my custom bar widgets and the hot corner |
 | [`subpixel-fonts`](docs/subpixel-fonts.md) | `fontconfig/conf.d/` | RGB subpixel font smoothing — sharper text on the ~118 PPI external LCD |
 | [`bar-font`](docs/bar-font.md) | `omarchy/shell.toml` | Bar font 12 → 15 |
-| [`terminal-font`](docs/terminal-font.md) | `foot/foot.ini` | foot font 9 → 14 |
+| [`terminal-font`](docs/terminal-font.md) | `foot/foot.ini` | foot font 9 → 11 |
 
 Each doc follows the same shape: the symptom or goal, what changed, **why it was
 done that way** (including the approaches that didn't work), how to verify it,
