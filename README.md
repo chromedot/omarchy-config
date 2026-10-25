@@ -31,6 +31,7 @@ symptom doesn't repeat it.
 | [`bar-widgets`](docs/bar-widgets.md) | `omarchy/shell.json` | Registers my custom bar widgets and the hot corner |
 | [`subpixel-fonts`](docs/subpixel-fonts.md) | `fontconfig/conf.d/` | RGB subpixel font smoothing — sharper text on the ~118 PPI external LCD |
 | [`bar-font`](docs/bar-font.md) | `omarchy/shell.toml` | Bar font 12 → 15 |
+| [`terminal-font`](docs/terminal-font.md) | `foot/foot.ini` | foot font 9 → 14 |
 
 Each doc follows the same shape: the symptom or goal, what changed, **why it was
 done that way** (including the approaches that didn't work), how to verify it,
