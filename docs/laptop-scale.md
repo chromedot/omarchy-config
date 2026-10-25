@@ -10,8 +10,8 @@ the lid, or with the LG unplugged.
 
 The 45" LG UltraGear 45GR75DC (5120x1440, ~118 PPI) was tried at 1.0 for the
 extra room; up close, individual pixels were visible inside letters, so it went
-back to 1.25. The laptop is at 1.6 and the LG at 1.25 today, so this rule is the difference
-rather than a difference — it matters again the moment the LG's scale changes.
+back to 1.25. The laptop is at 1.6 and the LG at 1.25 today, so this rule is what
+keeps them different — it matters again the moment the LG's scale changes.
 
 ## Cause
 

@@ -9,7 +9,8 @@ font=JetBrainsMono Nerd Font:size=11
 ```
 
 Omarchy's default for foot is `size=9`. That was too small to read comfortably
-on this display, so it went to 11 and (the font was briefly 14 before the panel scale was raised instead; the two compound).
+on this display, so it went to 11. (It was briefly 14, but the real problem was the
+whole display scale, so that was reverted — see `laptop-scale`; the two compound.)
 
 ## Why this way
 
