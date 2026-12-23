@@ -50,7 +50,7 @@ pointless — apply only the tweaks you want (see below).
 ## Usage
 
 ```bash
-git clone https://github.com/<you>/omarchy-config.git
+git clone https://github.com/chromedot/omarchy-config.git
 cd omarchy-config
 
 ./install.sh check     # which tweaks are applied?  (read-only, default)

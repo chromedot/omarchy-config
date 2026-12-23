@@ -14,7 +14,7 @@ the obvious gesture, so make it work.
 ## The change
 
 Two halves. The bindings live here; the widget and the script live in
-[omarchy-drag-to-workspace](https://github.com/amorey/omarchy-drag-to-workspace)
+[omarchy-drag-to-workspace](https://github.com/chromedot/omarchy-drag-to-workspace)
 because they stand on their own.
 
 ```lua
